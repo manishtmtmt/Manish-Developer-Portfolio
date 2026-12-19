@@ -3,7 +3,7 @@
     "name": "Manish Tiwari",
     "title": "Full Stack Engineer",
     "tagline": "Building Scalable Systems & AI-Powered Applications",
-    "bio": "Full Stack Engineer with 4+ years of experience developing modern web applications and AI-driven systems. Experienced in building scalable backend services, interactive frontend applications, and integrating advanced AI technologies such as Retrieval Augmented Generation and agent-based AI systems.",
+    "bio": "Full Stack Engineer with 3.5+ years of experience developing modern web applications and AI-driven systems. Experienced in building scalable backend services, interactive frontend applications, and integrating advanced AI technologies such as Retrieval Augmented Generation and agent-based AI systems.",
     "avatar": "https://res.cloudinary.com/my-first-blog-app/image/upload/v1773573245/Generated_Image_March_15_2026_-_4_37PM_u7h7bt.png",
     "resumeUrl": "https://drive.google.com/file/d/1dBUSvK05C5g0r4SLNSh5LRIa3tlJyIlZ/view?usp=sharing",
     "email": "manisht.mt.mt@gmail.com",
@@ -92,7 +92,7 @@
 
   "journey": [
     {
-      "year": "Sep 2024 - Mar 2026",
+      "year": "Sep 2024 - Present",
       "title": "Software Development Engineer L1",
       "organization": "Algorisys Technologies Pvt. Ltd.",
       "type": "experience",
@@ -391,7 +391,7 @@
   ],
 
   "quickSummary": {
-    "experience": "4+ Years",
+    "experience": "3.5+ Years",
     "topSkills": [
       "React/Next.js",
       "Node.js/Golang",
